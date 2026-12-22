@@ -5,12 +5,14 @@
 Draw glowing strings in midair with your hands, then pluck them. Air harp turns a webcam into an
 instrument: the longer the string, the lower the note.
 
+**[Play it in your browser](https://martipablo08-star.github.io/air-harp/)** (about a 15 MB download)
+
 ![Five glowing strings vibrating and throwing sparks](docs/screenshot.jpg)
 
 It runs entirely in the browser. The built page is a single file that works offline, and the camera
 picture never leaves your computer.
 
-## Run it
+## Run it locally
 
 You need [Node.js](https://nodejs.org) 20 or newer, a webcam and a current version of Chrome or Edge.
 
