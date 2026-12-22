@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Air harp</title>
+<meta name="claude:search" content="A webcam instrument. Pinch both hands and pull apart to draw a glowing string in midair, then pluck it with a fingertip. String length sets the pitch. Hand skeletons, sparks and vibrating light threads are drawn over the camera picture. Also playable with a mouse.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- build:styles -->
+</head>
+<body>
+<video id="cam" playsinline muted></video>
+<canvas id="art" aria-label="Playing area"></canvas>
+
+<section id="start">
+  <div>
+    <h1>Air harp</h1>
+    <p><b>Draw:</b> pinch thumb and index on both hands, pull apart, let go.</p>
+    <p><b>Play:</b> flick your index finger through a string.</p>
+    <p><b>Tune:</b> pinch an end and drag it. Longer is lower. Shrink it to nothing to remove it.</p>
+  </div>
+  <div class="go"><button id="on">Turn on camera</button><button id="mouse">Play with mouse</button></div>
+  <p id="msg" role="status"></p>
+</section>
+<div id="tip" role="status" hidden></div>
+<div id="bar" hidden>
+  <button id="undo" title="Z">Undo</button><button id="clear" title="C">Clear</button><button id="bones" title="H">Hide hands</button><button id="full" title="F">Full screen</button>
+</div>
+
+<!-- build:scripts -->
+</body>
+</html>
